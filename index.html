@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Charges Analytics Dashboard</title>
+    <meta name="description" content="Interactive dashboard for analyzing medical charges data with advanced visualizations">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="dashboard-container">
+        <!-- Header Section -->
+        <header class="dashboard-header">
+            <h1 class="dashboard-title">Medical Charges Analytics Dashboard</h1>
+            <p class="dashboard-subtitle">Comprehensive insights into healthcare costs and patient demographics</p>
+        </header>
+
+        <!-- Key Metrics Cards Section -->
+        <section class="metrics-section">
+            <div class="metric-card" id="card-total-records">
+                <div class="metric-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                </div>
+                <div class="metric-content">
+                    <h3 class="metric-label">Total Records</h3>
+                    <p class="metric-value" data-target="1339">0</p>
+                </div>
+            </div>
+
+            <div class="metric-card" id="card-avg-charges">
+                <div class="metric-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>
+                </div>
+                <div class="metric-content">
+                    <h3 class="metric-label">Average Charges</h3>
+                    <p class="metric-value" data-target="0" data-prefix="$">$0</p>
+                </div>
+            </div>
+
+            <div class="metric-card" id="card-smoker-premium">
+                <div class="metric-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        <polyline points="9 18 12 21 15 18"></polyline>
+                    </svg>
+                </div>
+                <div class="metric-content">
+                    <h3 class="metric-label">Smoker Premium</h3>
+                    <p class="metric-value" data-target="0" data-suffix="%">0%</p>
+                </div>
+            </div>
+
+            <div class="metric-card" id="card-age-range">
+                <div class="metric-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                </div>
+                <div class="metric-content">
+                    <h3 class="metric-label">Age Range</h3>
+                    <p class="metric-value" data-target="18">18-64 years</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Grid Section (placeholder for future charts) -->
+        <section class="charts-grid">
+            <!-- Charts will be added in subsequent phases -->
+        </section>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    
+    <!-- Application Scripts -->
+    <script src="js/dataLoader.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
